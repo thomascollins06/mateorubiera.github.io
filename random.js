@@ -6,11 +6,10 @@ const allPages = ["writings/carpe-diem.html",
                   "writings/xanadu.html", 
                   "chatroom.html", 
                   "index.html",
-                  "links.html",
+                  "new_sites.html",
+                  "old_sites.html",
                   "writings.html",
-                  "other/crossword.html",
-                  "other/malcolm.html",
-                  "other/qotd.html"];
+                  "crossword.html"];
 
 randPage();
 
